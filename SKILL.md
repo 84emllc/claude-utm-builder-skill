@@ -34,7 +34,7 @@ Interactive. Operator pastes URL plus (maybe) context. You guess params, present
 
 ## First-pass reply shape
 
-```
+```text
 | param | guess | why |
 |---|---|---|
 | utm_source | newsletter | going in email newsletter |
