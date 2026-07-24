@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `github` as a recognized cross-site `utm_source`: a repo README or issue linking to an owned site maps to `utm_source=github`, `utm_medium=referral`. Added to the guess heuristics table and the cross-site conventions bullet.
+
 ## [0.1.0] - 2026-07-23
 
 ### Added
