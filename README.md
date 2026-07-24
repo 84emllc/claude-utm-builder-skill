@@ -29,7 +29,7 @@ The skill is then discoverable by its `name` and `description` frontmatter. No b
 
 Paste a URL and say what it is for:
 
-```
+```text
 utm link. https://example.com/blog/some-post/  going in my email newsletter
 ```
 
